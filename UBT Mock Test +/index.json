@@ -1,0 +1,13 @@
+{
+ "v": 1,
+ "tests": [
+  {
+   "id": "test01",
+   "v": 3,
+   "title": "UBT Model Test 01",
+   "file": "UBT-Model-Test-01.zip",
+   "size": 2017929,
+   "sha256": "1f60bad7612115e8e38424a84b19e20976a43b3bfc8b505c5e65cabedda97188"
+  }
+ ]
+}
